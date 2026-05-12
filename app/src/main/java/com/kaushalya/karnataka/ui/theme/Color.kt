@@ -1,0 +1,52 @@
+package com.kaushalya.karnataka.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val KarnatakaGold      = Color(0xFFE9A800)
+val KarnatakaGoldDark  = Color(0xFFC68900)
+
+// Dark theme
+val md_theme_dark_primary             = KarnatakaGold
+val md_theme_dark_onPrimary           = Color(0xFF3D2800)
+val md_theme_dark_primaryContainer    = Color(0xFF593D00)
+val md_theme_dark_onPrimaryContainer  = Color(0xFFFFDC87)
+val md_theme_dark_secondary           = Color(0xFFFFB3AA)
+val md_theme_dark_onSecondary         = Color(0xFF680012)
+val md_theme_dark_secondaryContainer  = Color(0xFF93001C)
+val md_theme_dark_onSecondaryContainer= Color(0xFFFFDAD6)
+val md_theme_dark_tertiary            = Color(0xFFBBC3FF)
+val md_theme_dark_onTertiary          = Color(0xFF0E1B80)
+val md_theme_dark_tertiaryContainer   = Color(0xFF2731A1)
+val md_theme_dark_onTertiaryContainer = Color(0xFFDDE1FF)
+val md_theme_dark_background          = Color(0xFF1C1B1F)
+val md_theme_dark_onBackground        = Color(0xFFE6E1E5)
+val md_theme_dark_surface             = Color(0xFF1C1B1F)
+val md_theme_dark_onSurface           = Color(0xFFE6E1E5)
+val md_theme_dark_surfaceVariant      = Color(0xFF49454F)
+val md_theme_dark_onSurfaceVariant    = Color(0xFFCAC4D0)
+val md_theme_dark_outline             = Color(0xFF938F99)
+val md_theme_dark_error               = Color(0xFFFFB4AB)
+val md_theme_dark_onError             = Color(0xFF690005)
+
+// Light theme
+val md_theme_light_primary             = Color(0xFF7A5700)
+val md_theme_light_onPrimary           = Color(0xFFFFFFFF)
+val md_theme_light_primaryContainer    = Color(0xFFFFDC87)
+val md_theme_light_onPrimaryContainer  = Color(0xFF261800)
+val md_theme_light_secondary           = Color(0xFFBB1529)
+val md_theme_light_onSecondary         = Color(0xFFFFFFFF)
+val md_theme_light_secondaryContainer  = Color(0xFFFFDAD6)
+val md_theme_light_onSecondaryContainer= Color(0xFF410005)
+val md_theme_light_tertiary            = Color(0xFF3949AB)
+val md_theme_light_onTertiary          = Color(0xFFFFFFFF)
+val md_theme_light_tertiaryContainer   = Color(0xFFDDE1FF)
+val md_theme_light_onTertiaryContainer = Color(0xFF001063)
+val md_theme_light_background          = Color(0xFFFFFBFE)
+val md_theme_light_onBackground        = Color(0xFF1C1B1F)
+val md_theme_light_surface             = Color(0xFFFFFBFE)
+val md_theme_light_onSurface           = Color(0xFF1C1B1F)
+val md_theme_light_surfaceVariant      = Color(0xFFEAE5EC)
+val md_theme_light_onSurfaceVariant    = Color(0xFF49454F)
+val md_theme_light_outline             = Color(0xFF7A757F)
+val md_theme_light_error               = Color(0xFFBA1A1A)
+val md_theme_light_onError             = Color(0xFFFFFFFF)
